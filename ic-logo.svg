@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-labelledby="title">
+<title id="title">IC Internal Control</title>
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#092c51"/>
+<path d="M15 43h34" stroke="#a9d7cb" stroke-width="2" stroke-linecap="round"/>
+<rect x="16" y="31" width="8" height="10" rx="2" fill="#a9d7cb"/>
+<rect x="28" y="23" width="8" height="18" rx="2" fill="#58b7a5"/>
+<rect x="40" y="15" width="8" height="26" rx="2" fill="#fffdf8"/>
+<text x="76" y="34" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#092c51">IC</text>
+<text x="77" y="51" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#08736b">INTERNAL CONTROL</text>
+</svg>
